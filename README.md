@@ -22,6 +22,7 @@ Know a tool that belongs here? [Submit a PR!](CONTRIBUTING.md)
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [ShipClip](https://shipclip.app) | Fast, native Mac screen recorder. Auto zoom-to-click, auto captions, background removal, and shareable links with viewer analytics. Only 5 MB. | Paid |
+| [CamSwitch](https://camswitch.app/) | Record demos and podcasts with live multicamera switching, separate camera recordings, and a built-in editor. | Paid |
 
 ## Video & Audio Production
 
