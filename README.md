@@ -43,6 +43,7 @@ Know a tool that belongs here? [Submit a PR!](CONTRIBUTING.md)
 |------|-------------|---------|
 | [ebb](https://ebb.cool) | Focus timer that fades your screen to help you stay in flow. | Free / Paid |
 | [GroupCtrl](https://github.com/brodmo/GroupCtrl) | Hotkey management — group and toggle keyboard shortcuts across apps. | Free |
+| [Klakk](https://tryklakk.com/en/download/#website-mac) | Plays mechanical keyboard sounds as you type across Mac apps, with adjustable volume and a three-day trial. | Paid |
 
 ## Developer Tools
 
