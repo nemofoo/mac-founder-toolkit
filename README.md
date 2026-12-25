@@ -36,6 +36,7 @@ Know a tool that belongs here? [Submit a PR!](CONTRIBUTING.md)
 |------|-------------|---------|
 | [Obsidian](https://obsidian.md) | Markdown-based knowledge base with local-first storage and plugin ecosystem. | Free / Paid |
 | [Tota](https://www.heytota.com) | On-device text to speech. Listen to articles, docs, and notes naturally. | Paid |
+| [Take Dictation](https://takedictation.com/) | On-device English dictation for Mac that inserts text into the app you are using. | Paid |
 
 ## Productivity
 
